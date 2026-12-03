@@ -1,13 +1,13 @@
 # Project Billboard Year-End Hot 100 Songs (1980 - 2025)
 
 ## Work Distribution
-### Part 1:
+### Task 1:
 - Anton
 - Ditlef
-### Part 2:
+### Task 2:
 - Margot
 - Katerina
-### Part 3: 
+### Task 3: 
 - Oliwka
 
 ## Next Meeting: 10/12 @ 11:00
