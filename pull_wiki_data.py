@@ -19,6 +19,14 @@ for year in range(1980, 2026):
 
         # find the columns by name since the numb column is weird sometimes
         rank_col = [c for c in table.columns if "No" in c or "№" in c][0]
+        '''
+        Here is another way of writing it (expanded form) ^^^
+        matches = []
+        for c in table.columns:
+            if "No" in c or "№" in c:
+                matches.append(c)
+        rank_col = matches[0]
+        '''
         title_col = [c for c in table.columns if "Title" in c][0]
         artist_col = [c for c in table.columns if "Artist" in c][0]
         # keep the 3 cols and use the same names every year
