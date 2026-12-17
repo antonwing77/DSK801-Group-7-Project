@@ -5,8 +5,8 @@
 - Anton - Core Collection
 - Ditlef - Cleaning Data
 ### Task 2:
-- Margot - 2 sub tasks
-- Katerina - 2 sub tasks
+- Margot - 3 & 4  sub tasks
+- Katerina - 1 &2  sub tasks
 ### Task 3: 
 - Oliwka
 
